@@ -1,0 +1,80 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Lato:wght@300;400;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 40 33% 96%;
+    --foreground: 30 10% 20%;
+
+    --card: 40 40% 97%;
+    --card-foreground: 30 10% 20%;
+
+    --popover: 40 40% 97%;
+    --popover-foreground: 30 10% 20%;
+
+    --primary: 36 60% 42%;
+    --primary-foreground: 40 33% 96%;
+
+    --secondary: 35 30% 88%;
+    --secondary-foreground: 30 10% 25%;
+
+    --muted: 35 20% 90%;
+    --muted-foreground: 30 8% 50%;
+
+    --accent: 36 50% 50%;
+    --accent-foreground: 40 33% 96%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 35 25% 85%;
+    --input: 35 25% 85%;
+    --ring: 36 60% 42%;
+
+    --radius: 0.5rem;
+
+    --wedding-gold: 36 60% 42%;
+    --wedding-cream: 40 33% 96%;
+    --wedding-blush: 20 40% 90%;
+    --wedding-sage: 140 15% 65%;
+    --wedding-dark: 30 10% 20%;
+  }
+
+  .dark {
+    --background: 30 10% 10%;
+    --foreground: 40 33% 96%;
+    --card: 30 10% 14%;
+    --card-foreground: 40 33% 96%;
+    --popover: 30 10% 14%;
+    --popover-foreground: 40 33% 96%;
+    --primary: 36 60% 50%;
+    --primary-foreground: 30 10% 10%;
+    --secondary: 30 15% 20%;
+    --secondary-foreground: 40 33% 96%;
+    --muted: 30 15% 20%;
+    --muted-foreground: 35 15% 60%;
+    --accent: 36 50% 50%;
+    --accent-foreground: 30 10% 10%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 30 15% 25%;
+    --input: 30 15% 25%;
+    --ring: 36 60% 50%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Lato', sans-serif;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Playfair Display', serif;
+  }
+}
